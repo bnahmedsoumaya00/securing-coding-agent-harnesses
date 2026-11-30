@@ -1,10 +1,3 @@
-## Step 4 — Create `README.md`
-
-Press `Ctrl+N`, save as **`README.md`** (in the root, same level as `.gitignore`).
-
-Paste this:
-
-```markdown
 # Securing Coding Agent Harnesses
 
 > **Educational security research project.**
@@ -50,4 +43,3 @@ screenshots/    ← evidence of attacks & blocks
 
 ## License
 MIT — for educational use.
-```
