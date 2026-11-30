@@ -6,11 +6,8 @@ __pycache__/
 venv/
 *.egg-info/
 
-# Keys — NEVER commit private keys
-keys/
-*.pem
-*.key
-*.sig
+# Keys — NEVER commit private key
+keys/private.pem
 
 # VS Code
 .vscode/
