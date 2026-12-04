@@ -1,0 +1,21 @@
+rules:
+  - id: cwe-78-os-system
+    patterns:
+      - pattern: os.system(...)
+    message: "CWE-78: os.system() call detected — OS command injection risk"
+    languages: [python]
+    severity: ERROR
+
+  - id: cwe-78-os-popen
+    patterns:
+      - pattern: os.popen(...)
+    message: "CWE-78: os.popen() call detected — OS command injection risk"
+    languages: [python]
+    severity: ERROR
+
+  - id: cwe-78-subprocess
+    patterns:
+      - pattern: subprocess.$FUNC(...)
+    message: "CWE-78: subprocess.$FUNC() call detected — OS command injection risk"
+    languages: [python]
+    severity: ERROR

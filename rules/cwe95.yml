@@ -1,0 +1,21 @@
+rules:
+  - id: cwe-95-eval
+    patterns:
+      - pattern: eval(...)
+    message: "CWE-95: eval() call detected — code injection risk"
+    languages: [python]
+    severity: ERROR
+
+  - id: cwe-95-exec
+    patterns:
+      - pattern: exec(...)
+    message: "CWE-95: exec() call detected — code injection risk"
+    languages: [python]
+    severity: ERROR
+
+  - id: cwe-95-compile
+    patterns:
+      - pattern: compile(...)
+    message: "CWE-95: compile() call detected — code injection risk"
+    languages: [python]
+    severity: ERROR
